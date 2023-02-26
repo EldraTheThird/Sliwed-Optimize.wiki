@@ -7,8 +7,9 @@
 4. You should check the PC specs before install [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) version or [Fabric](http://fabricmc.net/)/[QuiltMC](https://quiltmc.org/) version, because it will greatly affect the performance of modpack on your PC
 ### II. Information about future versions:
 1. I will add (a few) QoL mods :/ because they can reduce the performance of modpack so I will pick some mods before adding :/
-2. Modpacks will be named (in Modrinth) in the following way: `<mcversion>_<modpackversion>_<modloader>`
-For example, the Sliwed version for Fabric 1.18.2 v1.3.1fixed will be named `mc1.18x_v1.3.1fixed_fabric`. This will make it easier to identify the versions you're looking for
+2. Modpacks will be named (in Modrinth) in the following way: `<modloader> <mcver> <modpackver>`
+For example: version 1.5.2 of Fabric 1.18.2 will be named Fabric 1.18.2 v1.5.2\
+The file is different, it will be named according to the pattern `<mcver>_<modloader>_<modpackver>`. Example: mc1.18.2_fabric_1.5.2
 3. Plan: make Discord RPC of modpack to let your friends know you are playing this modpack :)
 4. In later versions, Sliwed Minecraft will have Thymine mod instead of KronHUD :/ Because Thymine has quite interesting features such as FullBright, ToggleSprint, Potion/ArmorHud,... (generally PvP support features)\
 Credit: Information about Thymine can be found from [Modrinth](https://modrinth.com/mod/thymine) or [Github](https://github.com/Toshimichi0915/Thymine)
