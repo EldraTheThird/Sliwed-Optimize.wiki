@@ -13,4 +13,4 @@ The file is different, it will be named according to the pattern `<mcver>_<modlo
 3. Plan: make Discord RPC of modpack to let your friends know you are playing this modpack :)
 4. In later versions, Sliwed Minecraft will have Thymine mod instead of KronHUD :/ Because Thymine has quite interesting features such as FullBright, ToggleSprint, Potion/ArmorHud,... (generally PvP support features)\
 Credit: Information about Thymine can be found from [Modrinth](https://modrinth.com/mod/thymine) or [Github](https://github.com/Toshimichi0915/Thymine)
-5. This modpack will support from 1.16.5/1.18.2 and 1.19.2/3 (If 1.20 comes out? I think I will do it later because, it's quite new and doesn't have many mods support right now :/)
+5. This modpack will support 1.18.2 and 1.19.2/3 (Forge never support, sorry about that)
