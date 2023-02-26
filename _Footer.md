@@ -4,8 +4,9 @@ English part is done, now it's Vietnamese :D
 ### I. Bạn cần biết điều gì?
 1. Bản modpack này đã được tinh chỉnh để hoạt động tốt nhất với PC cấu hình thấp
 2. Bạn hoàn toàn có thể thêm/bớt/sửa mod và tạo modpack của riêng mình
-3. Phiên bản [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) cho hiệu suất thấp hơn phiên bản [Fabric](http://fabricmc.net/)/[QuiltMC](https://quiltmc.org/) vì [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) không có nhiều mod tối ưu hóa :/
-4. Bạn nên kiểm tra thông số kỹ thuật của PC trước khi cài đặt phiên bản [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) hoặc [Fabric](http://fabricmc.net/)/[QuiltMC] (https://quiltmc.org/), vì nó sẽ ảnh hưởng rất nhiều đến hiệu suất của modpack trên PC của bạn
+3. Phiên bản [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) cho hiệu suất thấp hơn phiên bản [Fabric](http://fabricmc.net/) vì [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) không có nhiều mod tối ưu hóa :/\
+Vì vậy mình sẽ loại bỏ Forge khỏi danh sách các phiên bản được hỗ trợ
+4. Bạn nên kiểm tra thông số kỹ thuật của PC trước khi cài đặt phiên bản [Fabric](http://fabricmc.net/), vì nó sẽ ảnh hưởng rất nhiều đến hiệu suất của modpack trên PC của bạn
 ### II. Thông tin về các phiên bản trong tương lai:
 1. Mình sẽ thêm (một vài) mod QoL :/ vì chúng có thể làm giảm hiệu năng của modpack nên mình sẽ chọn một số mod trước khi thêm :/
 2. Modpack sẽ được đặt tên (trong Modrinth) theo cách sau: `<modloader> <mcver> <modpackver>`
