@@ -3,8 +3,9 @@
 ### I. What do you need to know?
 1. This modpack has been tweaked for best performance with low-ends PC
 2. You can completely add/remove/edit mods and create your own modpack
-3. [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) version gives lower performance than the [Fabric](http://fabricmc.net/)/[QuiltMC](https://quiltmc.org/) because [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) doesn't have many optimization mods :/
-4. You should check the PC specs before install [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) version or [Fabric](http://fabricmc.net/)/[QuiltMC](https://quiltmc.org/) version, because it will greatly affect the performance of modpack on your PC
+3. [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) version gives lower performance than the [Fabric](http://fabricmc.net/)/[QuiltMC](https://quiltmc.org/) because [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) doesn't have many optimization mods :/\
+So I will remove Forge from the list of supported versions
+4. You should check the PC specs before install [Fabric](http://fabricmc.net/) version, because it will greatly affect the performance of modpack on your PC
 ### II. Information about future versions:
 1. I will add (a few) QoL mods :/ because they can reduce the performance of modpack so I will pick some mods before adding :/
 2. Modpacks will be named (in Modrinth) in the following way: `<modloader> <mcver> <modpackver>`
