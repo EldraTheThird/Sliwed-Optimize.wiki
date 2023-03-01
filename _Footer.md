@@ -14,7 +14,7 @@ Ví dụ: phiên bản 1.5.2 của Fabric 1.18.2 sẽ có tên là Fabric 1.18.2
 Tệp thì khác, nó sẽ được đặt tên theo mẫu `<mcver>_<modloader>_<modpackver>`. Ví dụ: mc1.18.2_fabric_1.5.2
 3. Kế hoạch:
 - [x] Tạo Discord RPC của modpack để cho bạn bè của bạn biết bạn đang chơi modpack này :)
-- [ ] Hỗ trợ 1.19.2/3
+- [x] Hỗ trợ 1.19.2/3
 - [ ] Tìm hiểu thêm về các mod thực sự cải thiện hiệu suất trò chơi
 4. Ở các phiên bản sau, Sliwed Minecraft sẽ có mod Thymine thay vì KronHUD :/ Vì Thymine có các tính năng khá thú vị như FullBright, ToggleSprint, Potion/ArmorHud,... (nói chung là các tính năng hỗ trợ PvP)\
 Credit: Thông tin về Thymine có thể được tìm thấy từ [Modrinth](https://modrinth.com/mod/thymine) hoặc [Github](https://github.com/Toshimichi0915/Thymine)
