@@ -16,6 +16,6 @@ Tệp thì khác, nó sẽ được đặt tên theo mẫu `<mcver>_<modloader>_
 - [x] Tạo Discord RPC của modpack để cho bạn bè của bạn biết bạn đang chơi modpack này :)
 - [x] Hỗ trợ 1.19.2/3
 - [ ] Tìm hiểu thêm về các mod thực sự cải thiện hiệu suất trò chơi
-4. Ở các phiên bản sau, Sliwed Minecraft sẽ có mod Thymine thay vì KronHUD :/ Vì Thymine có các tính năng khá thú vị như FullBright, ToggleSprint, Potion/ArmorHud,... (nói chung là các tính năng hỗ trợ PvP)\
+4. Ở các phiên bản sau, Sliwed Optimized sẽ có mod Thymine thay vì KronHUD :/ Vì Thymine có các tính năng khá thú vị như FullBright, ToggleSprint, Potion/ArmorHud,... (nói chung là các tính năng hỗ trợ PvP)\
 Credit: Thông tin về Thymine có thể được tìm thấy từ [Modrinth](https://modrinth.com/mod/thymine) hoặc [Github](https://github.com/Toshimichi0915/Thymine)
 5. Modpack này sẽ hỗ trợ 1.18.2 và 1.19.2/3 (Forge không bao giờ hỗ trợ, xin lỗi về điều đó)
