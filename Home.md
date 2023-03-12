@@ -1,4 +1,4 @@
-## Welcome to the wiki of [Sliwed Minecraft](https://modrinth.com/modpack/sliwed-minecraft)!
+## Welcome to the wiki of [Sliwed Optimized](https://modrinth.com/modpack/sliwed-optimized)!
 
 ### I. What do you need to know?
 1. This modpack has been tweaked for best performance with low-ends PC
