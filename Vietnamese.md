@@ -1,5 +1,5 @@
 English part is done, now it's Vietnamese :D
-## Chào mừng bạn đến với wiki của [Sliwed Optimized](https://modrinth.com/modpack/sliwed-optimized)!
+## Chào mừng bạn đến với wiki của [Sliwed Optimize](https://modrinth.com/modpack/sliwed-optimize)!
 
 ### I. Bạn cần biết điều gì?
 1. Bản modpack này đã được tinh chỉnh để hoạt động tốt nhất với PC cấu hình thấp
